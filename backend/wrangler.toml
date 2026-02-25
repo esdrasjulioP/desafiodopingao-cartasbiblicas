@@ -1,0 +1,12 @@
+name = "quem-sou-eu-backend-v4"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[durable_objects.bindings]]
+name = "PontosBiblicoDO"
+class_name = "PontosBiblicoDO"
+script_name = "quem-sou-eu-backend-v4"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["PontosBiblicoDO"]
